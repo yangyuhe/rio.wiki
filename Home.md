@@ -1,1 +1,1 @@
-Welcome to the rio wiki!
+Welcome to the rio.js wiki!
